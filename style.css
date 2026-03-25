@@ -1,0 +1,351 @@
+ .head-box
+            {
+                width: auto;
+                height: 15vh;
+                background: rgba(15, 23, 42, 0.85);
+                color: #f1f5f9;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+            }
+            .header-text
+            {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 15vh;
+                font-family: arial;
+                font-size: 25px;
+            }
+            .profile-box
+            {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                width: 250px;
+                box-shadow: 2px 2px 5px grey;
+                height: 320px;
+                margin-left: 80px;
+                background-color: #FFFFFF;
+                border-radius: 10px;
+                transition: 0.3s ease;
+            }
+            .profile-image
+            { 
+                width: 150px;
+                height: 150px;
+                object-fit: cover;
+                border-radius: 150px;
+                margin-top: 10px;
+                box-shadow: 2px 3px 10px grey;
+                transition: 0.3s ease;
+            }
+            .img:hover
+            {
+                transform: translateY(-5px);
+                box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.849);
+            }
+            .profile-container
+            {
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+                height: 70vh;
+                margin: auto;
+                width: auto;
+                flex-direction: row;
+                gap: 200px;
+                background-color: #c2c9d18a;
+                transition: 0.3s ease;
+
+            }
+            .profile-name
+            {
+              text-shadow: 2px 2px 5px grey;
+              font-weight: 750;
+              font-family: arial;
+              color: rgba(0, 0, 0, 0.644);
+              font-size: large;
+              margin-top: 12px;
+              margin-bottom: 8px;
+            }
+            .profile-content
+            {
+              width: 210px;
+              font-size: 15.5px;
+              text-align: center;
+              margin-bottom: 20px;
+              margin-top: 5px;
+              line-height: 1.5;
+             
+            }
+            .content:hover,.centercontent:hover
+            {
+                background: #111827;
+                color: #e5e7eb;
+                cursor: pointer;
+                border-radius: 8px;
+                transition: 0.3s ease; 
+            }
+            .content-box
+            {
+                background-color: grey;
+                height: 100px;
+            }
+            .center-box
+            {
+                display: flex;
+                justify-content: center;
+                width: 300px;
+                line-height: 2;
+                box-shadow: 2px 2px 5px #111827;
+                border: none;
+                text-align: center;
+                background-color: #FFFFFF;
+                border-radius: 10px;
+            }
+            .third-box
+            {
+                border: none;
+                height: 320px;
+                width: 200px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 2px;
+                box-shadow: 2px 2px 5px grey;
+                background-color: #FFFFFF;
+                border-radius: 10px;
+            }
+            .box3-text1:hover,.box3-text2:hover,.box3-text3:hover,.box3-text4:hover,.box3-text5:hover
+            {
+                text-decoration: underline;
+                cursor: pointer;
+                background: #111827;
+                color: #e5e7eb;
+                border-radius: 2px;
+                cursor: pointer;
+                transition: 0.3s ease; 
+            }
+            .base-box
+            {
+                background-color: #2C3E50;
+                width: auto;
+                height: 15vh;
+                display: block;
+            }
+            .header-textbox
+            {
+                border: 2px solid rgba(255, 255, 255, 0.76);
+                width: 400px;
+                height: 7vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 25px;
+            }
+            .page2-bigcontainer
+            {
+                display: flex;
+                gap: 40px;
+                height: 100vh;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                background-color: #E2E6E9;
+            }
+            .row-textbox1
+            {
+                transform: translateY(-150px);
+                text-align: center;
+            }
+            .row-textbox2
+            {
+                transform: translateY(0px);
+                text-align: center;
+            }
+            .row-textbox3
+            {
+               transform: translateY(150px);
+               text-align: center;
+            }
+            .page2box
+            {
+                 width: 400px;
+                 border-radius: 20px;
+                 box-shadow: 2px  2px 10px grey;
+                 border: none;
+                 height: 180px;
+                 margin: auto;
+                 font-size: 18px;
+                 background-color: white;
+            }
+            .boxstyle:hover
+            {
+                cursor: pointer;
+                background: #394766ea;
+                color: #e5e7eb;
+                border-radius: 2px;
+                cursor: pointer;
+                transition: 0.3s ease; 
+                border-radius: 20px;
+            }
+            .side-box
+            {
+                background-color: #2c3e50e0;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                width: 500px;
+                flex-direction: column;
+            }
+            .side-box2
+            {
+                border-radius: 14px;
+                height: auto;
+                width: 350px;
+                font-size: 20px;
+                line-height: 1.5;
+                text-align: justify;
+                color:  #FFFFFF;
+            }
+            .stext
+            {
+                padding: 2px 10px;
+            }
+            .sidebox-style:hover
+            {
+                transform: translateY(-6);
+                box-shadow: 4px 8px 20px rgba(0, 0, 0, 0.548);
+                transition: 0.3s ease;
+                cursor: pointer;
+
+            }
+            .page3-box
+            {
+                height: 100vh;
+                width:  977px ;
+                background-color: white;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                gap: 50px;
+            }
+            .page3-subbox
+            {
+                 height: auto;
+                 width: 400px;
+                 padding: 0px 20px;
+                 border-radius: 20px;
+                 line-height: 2;
+                 font-size: 20px;
+                 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.171);
+                 color: #283b4eea;
+            }
+            .style-subbox:hover,.titleboxHover:hover
+            {
+                transform:translateY(-5px);
+                box-shadow: 0px 10px 25px rgba(167, 162, 162, 0.473);
+                transition: 0.3s ease;
+            }
+            .page3-subbox1
+            {
+                 height: 50px;
+                 width: 300px;
+                 border-radius: 20px;
+                 font-size: 20px;
+                 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.171);
+                 color: #283b4eea;
+                 display: flex;
+                 align-items: center;
+                 justify-content: center;
+                 font-weight: 750;
+            }
+            .page4-endbox
+            {
+                background-color: #2C3E50;
+                height: 15%;
+                width: auto;
+            }
+            .page4-titlebox
+            {
+                width: auto;
+                height: 15%;
+                background-color: #2C3E50;
+                display: flex;
+                align-items: center;
+            }
+            .page4-centerbox
+            {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: row;
+                flex-wrap: wrap;
+                background-color: rgb(226, 230, 233);
+                height: 70%;
+                gap: 50px;
+                padding: 2px 100px;
+                transition: o.3s ease;
+
+            }
+            .left-titlebox
+            {
+                flex: 1;
+            }
+            .center-titlebox
+            {
+                flex: 1;
+                display: flex;
+                justify-content: center;
+                border: none;
+                border-radius: 8px;
+                box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.61);
+                color: white;
+                font-size: 20px;
+            }
+            .end-titlebox
+            {
+                flex: 1;
+                display: flex;
+                justify-content: center;
+                gap: 50px;
+                color: white;
+                font-size: 22px;           
+            }
+            .centerbox1-style,.centerbox2-style,.centerbox3-style
+            {
+                flex: 1;
+                border: none;
+                height: 250px;
+                border-radius: 20px;
+                transition: 0.3s  ease;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                color: #2C3E50;
+                font-size: 18px;
+                line-height: 0.5px;
+            }
+            .fa-linkedin,.fa-instagram,.fa-envelope
+            {
+                transition: 0.3s ease;
+            }
+            .stylelastbox:hover
+            {
+              transform: translateY(-5px); 
+              cursor: pointer;
+            }
+            .centerboxstyle:hover
+            {
+                transform: translateY(-5px);
+                box-shadow: 2px 8px 10px rgba(0, 0, 0, 0.699);
+            }
